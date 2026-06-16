@@ -1,3 +1,3 @@
 # Embedded-Systems-Bluetooth-Project
 
-A better and improved version of battleship for Robby
+README in procces <3
